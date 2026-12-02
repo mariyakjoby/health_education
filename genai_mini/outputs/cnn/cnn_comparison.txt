@@ -1,0 +1,20 @@
+CNN MODEL COMPARISON
+Dataset: DermaMNIST
+Number of classes: 7
+
+ORIGINAL CNN
+Epochs: 2
+Accuracy: 66.88%
+Limitation: Predicted only the majority class.
+
+CLASS-WEIGHTED CNN
+Epochs: 5
+Accuracy: 46.03%
+Balanced Accuracy: 40.90%
+Macro F1-score: 0.27
+
+CONCLUSION
+Class weighting improved minority-class recognition and
+macro F1-score, but reduced overall accuracy.
+Further improvement is required before reliable classification.
+Neither model is validated for medical diagnosis.

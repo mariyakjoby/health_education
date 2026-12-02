@@ -1,0 +1,3 @@
+Tokenizer,Vocabulary Size,Total Tokens,Average Tokens per Sentence,Maximum Tokens per Sentence,Unknown Tokens
+BPE (GPT-2),50257,79276,17.95,108,0
+WordPiece (BERT),30522,80930,18.32,101,1
